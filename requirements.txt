@@ -1,0 +1,14 @@
+faker==26.0.0
+numpy>=1.26
+pandas>=2.2
+pyarrow>=16.0
+duckdb>=1.0
+scipy>=1.13
+statsmodels>=0.14
+scikit-learn>=1.5
+streamlit>=1.36
+anthropic>=0.30
+matplotlib>=3.9
+seaborn>=0.13
+jupyter>=1.0
+ipykernel>=6.29

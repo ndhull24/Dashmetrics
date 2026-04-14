@@ -1,0 +1,8 @@
+data/
+dashmetrics.duckdb
+files.zip
+venv/
+__pycache__/
+*.pyc
+.env
+*.png
